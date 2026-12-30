@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Utsav Malla — developer and Computer Science graduate student at the University of New Mexico. Explore web development, software engineering, networking, systems and creative projects.">
+<meta name="theme-color" content="#d8e4ff">
+<title>Utsav Malla — Developer Portfolio</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=5">
+<script src="main.js?v=5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="Utsav Malla home"><span class="monogram">um<span>.</span></span></a>
+    <nav id="site-nav" aria-label="Primary navigation">
+      <a href="#top" aria-current="location">Home</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero new-hero" id="top">
+  <div class="hero-content">
+    <div class="hero-intro">
+      <div class="intro-copy">
+        <p class="hero-role">Experienced developer<span>.</span></p>
+        <p class="hero-sub">I build thoughtful web experiences and reliable software, with a background in networking and systems.</p>
+      </div>
+      <div class="hero-intro-meta">
+        <span>Based in Albuquerque, NM</span>
+        <span>M.S. Computer Science · UNM</span>
+      </div>
+    </div>
+    <h1 class="hero-name"><span class="name-word">Utsav</span> <span class="name-word">Malla<span class="name-dot">.</span></span></h1>
+    <div class="hero-bottom">
+      <a href="#work" class="button hero-cta">Explore my work</a>
+      <a href="#about" class="hero-about">More about me</a>
+    </div>
+  </div>
+</section>
+<section class="stack-strip tools-overview" aria-labelledby="tools-heading">
+  <div class="container tools-inner">
+    <h2 class="tools-heading" id="tools-heading">Tools I work with</h2>
+    <div class="tools-table-wrap">
+      <table class="tools-table" aria-label="Tools grouped by area of expertise">
+        <thead>
+          <tr><th scope="col">Web development</th><th scope="col">Software development</th><th scope="col">Networking &amp; systems</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML5</td><td>Java</td><td>Linux</td></tr>
+          <tr><td>CSS</td><td>Python</td><td>TCP/IP</td></tr>
+          <tr><td>JavaScript</td><td>Kotlin</td><td>DNS</td></tr>
+          <tr><td>TypeScript</td><td>C++</td><td>Active Directory</td></tr>
+          <tr><td>Svelte</td><td>Haskell</td><td>Proxmox</td></tr>
+          <tr><td>Laravel</td><td>Git</td><td>Kubernetes (k3s)</td></tr>
+          <tr><td>MySQL</td><td>GitHub</td><td>Windows Server</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="section work" id="work">
+  <div class="container">
+    <div class="section-intro"><div><p class="eyebrow">SELECTED WORK</p><h2>From production to prototypes.</h2></div><p>From maintaining a production website to building developer tools and interactive rendering systems.</p></div>
+    <article class="featured">
+      <div class="featured-copy">
+        <p class="eyebrow case-label">PROFESSIONAL EXPERIENCE · 2019–PRESENT</p>
+        <h3>ManpowerLink</h3>
+        <p class="lead">A live business website, built with web technologies and maintained over time.</p>
+        <ul class="case-list"><li>Worked on frontend development using HTML5 and JavaScript.</li><li>Developed and maintained backend functionality with Laravel and MySQL.</li><li>Applied SEO practices including image compression, structured data, editorial backlinks and clean URLs.</li><li>Continue to provide backend management and updates as needed.</li></ul>
+        <div class="tags"><span>Laravel</span><span>MySQL</span><span>JavaScript</span><span>HTML5</span><span>SEO</span></div>
+        <a class="button dark" href="https://manpowerlink.com" target="_blank" rel="noopener noreferrer">Visit live website</a>
+      </div>
+      <div class="featured-visual" role="img" aria-label="Illustrative architecture diagram showing the web frontend, Laravel application and MySQL database">
+        <div class="diagram">
+          <div class="diagram-head"><span>MANPOWERLINK</span><span>WEB ARCHITECTURE</span></div>
+          <div class="diagram-node"><span class="node-icon"> &lt;/&gt; </span><div><strong>Frontend</strong><small>HTML5 · JavaScript</small></div><span class="node-badge">UI</span></div>
+          <div class="connector"><span></span></div>
+          <div class="diagram-node"><span class="node-icon code-icon">{ }</span><div><strong>Application</strong><small>Laravel backend</small></div><span class="node-badge">API</span></div>
+          <div class="connector"><span></span></div>
+          <div class="diagram-node"><span class="database-icon" aria-hidden="true"></span><div><strong>Data layer</strong><small>MySQL</small></div><span class="node-badge">DB</span></div>
+          <div class="diagram-footer"><span>Architecture overview</span><span>Frontend → backend → database</span></div>
+        </div>
+      </div>
+    </article>
+    <div class="project-grid">
+      <article class="project">
+        <div class="project-art graphics-art">
+          <div class="art-top"><span>GRAPHICS ENGINE</span><span>WebGL2</span></div>
+          <div class="wireframe"><div class="cube"><div></div><div></div><div></div><div></div><div></div><div></div></div><span class="axis x-axis"></span><span class="axis y-axis"></span><span class="axis z-axis"></span></div>
+          <p class="art-caption">Scene graph · shaders · geometry</p>
+        </div>
+        <div class="project-body"><p class="eyebrow">PERSONAL PROJECT</p><h3>WebGL rendering library</h3><p>A reusable TypeScript library for building and rendering interactive 2D and 3D scenes in the browser.</p><div class="tags"><span>TypeScript</span><span>WebGL2</span><span>Svelte</span><span>GLSL</span></div><details><summary>Technical highlights</summary><ul><li>Renderer with shader programs, uniform setters, VAOs, VBOs and EBOs.</li><li>Scene graph organization with objects, nodes and projection controls.</li><li>Reusable 2D/3D geometry and wireframe rendering.</li></ul></details></div>
+      </article>
+      <article class="project">
+        <div class="project-art resume-art">
+          <div class="art-top"><span>DEVELOPER TOOL</span><span>LLM WORKFLOW</span></div>
+          <div class="resume-demo"><div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="demo-flow"><span>Resume + JD</span><div></div><strong>LLM</strong><div></div><span>Structured output</span></div><div class="paper output-paper"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <p class="art-caption">Illustrative processing workflow</p>
+        </div>
+        <div class="project-body"><p class="eyebrow">PERSONAL PROJECT</p><h3>ResumeRefiner</h3><p>An LLM-powered tool for tailoring resume content to a job description using structured outputs.</p><div class="tags"><span>LLM integration</span><span>JSON</span><span>Web application</span></div><details><summary>Technical highlights</summary><ul><li>Processes resume and job-description inputs.</li><li>Uses structured JSON placeholder mappings for resume content.</li><li>Designed around a repeatable document-tailoring workflow.</li></ul></details></div>
+      </article>
+    </div>
+    <section class="research-projects" id="github" aria-labelledby="research-heading">
+      <div class="research-heading">
+        <h3 id="research-heading">Software &amp; research projects<span class="artwork-dot">.</span></h3>
+        <a class="research-github" href="https://github.com/utsavm9139?tab=repositories" target="_blank" rel="noopener noreferrer">More on my GitHub</a>
+      </div>
+      <div class="research-grid">
+        <article class="research-card">
+          <h4>Software Supply Chain Diff Triage</h4>
+          <p>A security analysis framework for identifying suspicious npm package updates through JavaScript AST comparison, install script analysis and permission changes.</p>
+          <div class="tags"><span>Python</span><span>JavaScript AST</span><span>npm</span></div>
+          <a class="research-repo-link" href="https://github.com/utsavm9139/supply_chain_diff_triage" target="_blank" rel="noopener noreferrer" aria-label="View Software Supply Chain Diff Triage on GitHub">View repository</a>
+        </article>
+        <article class="research-card">
+          <h4>eBPF Container Anomaly Detection</h4>
+          <p>Linux container runtime monitoring using eBPF syscall tracing, behavioral profiling and sequence-based anomaly detection, with performance and false-positive benchmarking.</p>
+          <div class="tags"><span>Python</span><span>eBPF</span><span>Linux</span></div>
+          <a class="research-repo-link" href="https://github.com/utsavm9139/ebpf_container_anomaly_detection" target="_blank" rel="noopener noreferrer" aria-label="View eBPF Container Anomaly Detection on GitHub">View repository</a>
+        </article>
+        <article class="research-card">
+          <h4>AI Watermark Resilience</h4>
+          <p>A research framework that evaluates AI-generated text watermark detection accuracy and robustness across paraphrasing, formatting and truncation.</p>
+          <div class="tags"><span>Python</span><span>AI research</span><span>Watermarking</span></div>
+          <a class="research-repo-link" href="https://github.com/utsavm9139/ai_watermark_resilience" target="_blank" rel="noopener noreferrer" aria-label="View AI Watermark Resilience on GitHub">View repository</a>
+        </article>
+        <article class="research-card">
+          <h4>Repository-Aware Speculative Decoding</h4>
+          <p>A framework combining AST analysis, statistical language models and symbol tables to benchmark code-generation throughput, token acceptance and output equivalence.</p>
+          <div class="tags"><span>Python</span><span>AST analysis</span><span>LLM inference</span></div>
+          <a class="research-repo-link" href="https://github.com/utsavm9139/repo_aware_speculative_decoding" target="_blank" rel="noopener noreferrer" aria-label="View Repository-Aware Speculative Decoding on GitHub">View repository</a>
+        </article>
+        <article class="research-card">
+          <h4>Verified Automated Patching</h4>
+          <p>Automated security patch generation and verification using Semgrep, Python AST transformations, functional regression testing and vulnerability remediation validation.</p>
+          <div class="tags"><span>Python</span><span>Semgrep</span><span>Security testing</span></div>
+          <a class="research-repo-link" href="https://github.com/utsavm9139/verified_auto_patching" target="_blank" rel="noopener noreferrer" aria-label="View Verified Automated Patching on GitHub">View repository</a>
+        </article>
+      </div>
+    </section>
+    <section class="artwork-gallery" aria-labelledby="artworks-heading">
+      <div class="artwork-heading">
+        <h3 id="artworks-heading">Personal artworks<span class="artwork-dot">.</span></h3>
+        <p>Select an artwork to view the full image.</p>
+      </div>
+      <div class="artwork-grid">
+        <a class="artwork-tile" href="artworks/moonlit-wolf.webp" data-artwork-title="Moonlit wolf" aria-label="View moonlit wolf artwork in full size">
+          <img src="artworks/moonlit-wolf.webp" width="1325" height="2048" alt="Silhouette of a wolf howling beneath a luminous moon and blue starry sky." loading="lazy" decoding="async"><span class="artwork-expand" aria-hidden="true">+</span>
+        </a>
+        <a class="artwork-tile" href="artworks/create-inspire.webp" data-artwork-title="Create / Inspire" aria-label="View Create / Inspire artwork in full size">
+          <img src="artworks/create-inspire.webp" width="1920" height="1024" alt="Colorful Statue of Liberty collage with a skyline crown and the words Create and Inspire." loading="lazy" decoding="async"><span class="artwork-expand" aria-hidden="true">+</span>
+        </a>
+        <a class="artwork-tile" href="artworks/urban-collage.webp" data-artwork-title="Urban collage" aria-label="View urban collage artwork in full size">
+          <img src="artworks/urban-collage.webp" width="2000" height="1500" alt="Layered red, black and magenta urban collage with buildings, a figure and oversized typography." loading="lazy" decoding="async"><span class="artwork-expand" aria-hidden="true">+</span>
+        </a>
+      </div>
+      <dialog id="artwork-lightbox" class="artwork-lightbox" aria-labelledby="lightbox-title">
+        <div class="lightbox-header">
+          <h3 id="lightbox-title">Personal artwork</h3>
+          <button class="lightbox-close" type="button" aria-label="Close artwork preview" autofocus>×</button>
+        </div>
+        <div class="lightbox-stage">
+          <img id="lightbox-image" alt="">
+        </div>
+        <div class="lightbox-footer">
+          <div class="lightbox-navigation">
+            <button type="button" class="lightbox-previous">Previous</button>
+            <span class="lightbox-count" aria-live="polite"></span>
+            <button type="button" class="lightbox-next">Next</button>
+          </div>
+          <a id="lightbox-original" href="artworks/moonlit-wolf.webp" target="_blank" rel="noopener noreferrer">Open original image</a>
+        </div>
+      </dialog>
+    </section>
+  </div>
+</section>
+<section class="section skills-section" id="skills">
+  <div class="container skills-layout">
+    <div><p class="eyebrow">TECHNICAL SKILLS</p><h2>My development toolkit.</h2><p class="section-description">A foundation in web development, programming, networking, infrastructure, machine learning and creative computing.</p></div>
+    <div class="skills-grid">
+      <article><h3><span class="skill-symbol">&lt;/&gt;</span>Frontend</h3><p>HTML5, CSS, JavaScript, TypeScript, Svelte</p></article>
+      <article><h3><span class="skill-symbol">{ }</span>Backend</h3><p>PHP / Laravel, MySQL, APIs, JSON</p></article>
+      <article><h3><span class="skill-symbol">◇</span>Graphics</h3><p>WebGL2, GLSL, shaders, 2D/3D rendering</p></article>
+      <article><h3><span class="skill-symbol">{} </span>Programming</h3><p>Java, Python, Kotlin, C++, Haskell, Git</p></article>
+      <article><h3><span class="skill-symbol">#</span>Web optimization</h3><p>Technical SEO, structured data, clean URLs, image compression</p></article>
+      <article><h3><span class="skill-symbol">>_</span>Systems &amp; infrastructure</h3><p>Linux, Windows Server, Proxmox VE, virtualization, Kubernetes (k3s), eBPF</p></article>
+      <article><h3><span class="skill-symbol">⋯</span>Networking</h3><p>TCP/IP, DNS, UDP, peer-to-peer networks, Kademlia</p></article>
+      <article><h3><span class="skill-symbol">◎</span>Security &amp; access management</h3><p>Active Directory, group-based permissions, ACLs, delegated administration, Semgrep, software supply-chain security</p></article>
+      <article><h3><span class="skill-symbol">ML</span>Machine learning</h3><p>Reinforcement learning, data mining, computer vision, image segmentation</p></article>
+      <article><h3><span class="skill-symbol">✳</span>Creative tools</h3><p>Adobe Creative Cloud, Blender</p></article>
+    </div>
+  </div>
+</section>
+<section class="section about" id="about">
+  <div class="container about-layout">
+    <div class="about-heading"><p class="eyebrow">ABOUT ME</p><h2>Where ideas meet development.</h2><div class="initial-card"><div class="initials">UM<span>.</span></div><div class="initial-caption">Utsav Malla<br><span>Albuquerque, NM</span></div></div></div>
+    <div class="about-body">
+      <p class="lead">I'm a Computer Science graduate student at the University of New Mexico, with hands-on experience in web development, software engineering, systems and technical support.</p>
+      <p>I enjoy taking ideas from a technical concept to a usable interface. My work ranges from maintaining a production web application to experimenting with interactive graphics and software tools.</p>
+      <div class="experience">
+        <h3>Experience & education</h3>
+        <div class="timeline-item"><span>2019–Present</span><div><strong>Web development & maintenance</strong><small>ManpowerLink</small></div></div>
+        <div class="timeline-item"><span>Campus experience</span><div><strong>Student Lead Tech</strong><small>Adobe Creative Commons · University of New Mexico</small><p>Technical troubleshooting, Adobe software support, equipment management and student team supervision.</p></div></div>
+        <div class="timeline-item"><span>Graduate study</span><div><strong>Master of Science in Computer Science</strong><small>University of New Mexico</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact"><div class="container contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let's build something<br>worth using.</h2><p>Interested in web development, web design, software engineering and technology opportunities.</p></div><div class="contact-note"><strong>Utsav Malla</strong><span>Albuquerque, New Mexico</span>
+  <div class="contact-links">
+    <a href="mailto:utzavm@gmail.com"><span class="contact-link-label">Email</span><span>utzavm@gmail.com</span></a>
+    <a href="tel:+15058148185"><span class="contact-link-label">Phone</span><span>(505) 814-8185</span></a>
+    <a href="https://github.com/utsavm9139" target="_blank" rel="noopener noreferrer"><span class="contact-link-label">GitHub</span><span>@utsavm9139</span></a>
+  </div>
+</div></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© 2026 Utsav Malla</span><a href="#top">Back to top</a><span>Made for the web.</span></div></footer>
+</body>
+</html>
